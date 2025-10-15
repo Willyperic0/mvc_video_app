@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'controllers/video_controller.dart';
-import 'views/video_list_view.dart';
+import 'views/home_view.dart';
 
 void main() {
   runApp(MyApp());
@@ -47,7 +47,7 @@ class MyApp extends StatelessWidget {
             ),
           ),
         ),
-        home: VideoListView(),
+        home: HomeView(),
       ),
     );
   }
